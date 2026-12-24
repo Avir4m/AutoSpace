@@ -16,8 +16,8 @@ AutoSpace is an open-source social network for car enthusiasts, allowing users t
    ```bash
    git clone https://github.com/Avir4m/AutoSpace.git
    ```
-   
 2. Install dependencies:
+
    ```bash
    pip install -r requirements.txt
    ```
